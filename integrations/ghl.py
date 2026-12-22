@@ -29,11 +29,11 @@ class GHLClient:
         
         try:
             if method == "GET":
-                resp = requests.get(url, headers=self.headers, params=data)
+                resp = requests.get(url, headers=self.headers, params=data, timeout=10)
             elif method == "POST":
-                resp = requests.post(url, headers=self.headers, json=data)
+                resp = requests.post(url, headers=self.headers, json=data, timeout=10)
             elif method == "PUT":
-                resp = requests.put(url, headers=self.headers, json=data)
+                resp = requests.put(url, headers=self.headers, json=data, timeout=10)
             else:
                 raise ValueError(f"unsupported method: {method}")
             

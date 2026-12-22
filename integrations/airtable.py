@@ -36,13 +36,13 @@ class AirtableClient:
         
         try:
             if method == "GET":
-                resp = requests.get(url, headers=self.headers, params=data)
+                resp = requests.get(url, headers=self.headers, params=data, timeout=10)
             elif method == "POST":
-                resp = requests.post(url, headers=self.headers, json=data)
+                resp = requests.post(url, headers=self.headers, json=data, timeout=10)
             elif method == "PATCH":
-                resp = requests.patch(url, headers=self.headers, json=data)
+                resp = requests.patch(url, headers=self.headers, json=data, timeout=10)
             elif method == "DELETE":
-                resp = requests.delete(url, headers=self.headers)
+                resp = requests.delete(url, headers=self.headers, timeout=10)
             else:
                 raise ValueError(f"bad method: {method}")
             
