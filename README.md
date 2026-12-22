@@ -6,9 +6,9 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![OpenAI](https://img.shields.io/badge/OpenAI_GPT--4-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-[![HIPAA](https://img.shields.io/badge/HIPAA-Compliant-00A550?style=for-the-badge&logo=shield&logoColor=white)](#-hipaa-compliance)
+[![HIPAA](https://img.shields.io/badge/HIPAA-Designed_with_HIPAA_in_mind-00A550?style=for-the-badge&logo=shield&logoColor=white)](#-hipaa-considerations)
 
-**A HIPAA-compliant AI automation platform for independent pharmacies specializing in compounded medications.**
+**An AI automation platform for independent pharmacies specializing in compounded medications, designed with HIPAA in mind.**
 
 *Multi-channel communication • Smart intent routing • Automated workflows • Real-time analytics*
 
@@ -24,7 +24,7 @@
 <tr>
 <td width="50%">
 
-### 🔒 HIPAA-Safe AI Processing
+### 🔒 HIPAA-Aware AI Processing
 - PHI automatically de-identified before any AI/LLM calls
 - Secure re-identification after processing
 - Full audit trail logging
@@ -189,7 +189,7 @@ Pharmacy-AI-automation-system/
 ├── 📄 main.py                  # FastAPI entry point
 ├── ⚙️ config.py                # Settings & environment config
 │
-├── 🔒 phi/                     # HIPAA-safe data handling
+├── 🔒 phi/                     # HIPAA-aware data handling
 │   ├── deidentify.py           # Strip PHI before AI calls
 │   ├── reidentify.py           # Restore PHI after AI response
 │   └── models.py               # Data models
@@ -311,7 +311,7 @@ For testing without real APIs, set `MOCK_MODE=true` in your `.env` file. The sys
 
 ---
 
-## 🔒 HIPAA Compliance
+## 🔒 HIPAA Considerations
 
 This system is designed with HIPAA requirements in mind:
 

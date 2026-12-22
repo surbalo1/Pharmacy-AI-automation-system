@@ -12,7 +12,7 @@ from config import settings
 # create app
 app = FastAPI(
     title="Pharmacy AI System",
-    description="HIPAA-safe automation for independent pharmacy",
+    description="HIPAA-aware automation for independent pharmacy",
     version="0.1.0"
 )
 
